@@ -1,0 +1,16 @@
+EcoRoute AI
+
+EcoRoute AI is a sustainable route optimization system that suggests eco-friendly travel routes using AI and map APIs.
+
+Technology Stack
+Frontend: HTML, CSS, JavaScript
+Backend: Java Spring Boot
+APIs: TomTom / OpenStreetMap
+Database: MySQL
+
+Features
+- Eco-friendly route recommendation
+- Carbon emission calculation
+- Health assistance for passengers
+- Route optimization
+- Admin dashboard
