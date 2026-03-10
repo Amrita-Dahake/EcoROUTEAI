@@ -1,0 +1,7 @@
+{
+  "name": "EcoRoute – Smart Sustainable Navigation features",
+  "description": "A sustainable navigation platform that calculates eco-friendly routes and tracks carbon footprint using interactive maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
